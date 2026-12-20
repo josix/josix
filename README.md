@@ -190,10 +190,10 @@ Claude Code multi-agent orchestration plugin with specialized agents for explora
 
 > **How it works**: This section is automatically updated every 30 minutes using a [GitHub Actions workflow](.github/workflows/update-activity.yml) that fetches my latest GitHub activities and updates this README file.
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#23](https://github.com/josix/agent-flow/pull/23) in [josix/agent-flow](https://github.com/josix/agent-flow)
-2. 💪 Opened PR [#23](https://github.com/josix/agent-flow/pull/23) in [josix/agent-flow](https://github.com/josix/agent-flow)
-3. 🎉 Merged PR [#8](https://github.com/josix/agentic-retrieval/pull/8) in [josix/agentic-retrieval](https://github.com/josix/agentic-retrieval)
-4. 💪 Opened PR [#8](https://github.com/josix/agentic-retrieval/pull/8) in [josix/agentic-retrieval](https://github.com/josix/agentic-retrieval)
-5. 🎉 Merged PR [#7](https://github.com/josix/agentic-retrieval/pull/7) in [josix/agentic-retrieval](https://github.com/josix/agentic-retrieval)
+1. 💪 Opened PR [#24](https://github.com/josix/agent-flow/pull/24) in [josix/agent-flow](https://github.com/josix/agent-flow)
+2. 🎉 Merged PR [#23](https://github.com/josix/agent-flow/pull/23) in [josix/agent-flow](https://github.com/josix/agent-flow)
+3. 💪 Opened PR [#23](https://github.com/josix/agent-flow/pull/23) in [josix/agent-flow](https://github.com/josix/agent-flow)
+4. 🎉 Merged PR [#8](https://github.com/josix/agentic-retrieval/pull/8) in [josix/agentic-retrieval](https://github.com/josix/agentic-retrieval)
+5. 💪 Opened PR [#8](https://github.com/josix/agentic-retrieval/pull/8) in [josix/agentic-retrieval](https://github.com/josix/agentic-retrieval)
 <!--END_SECTION:activity-->
 
